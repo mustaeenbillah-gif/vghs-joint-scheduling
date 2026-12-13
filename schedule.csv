@@ -1,0 +1,58 @@
+Flight No.,Operation,Airline,ac,size,pax,Scheduled Time,role,actual_delay
+SH501,Arrival,SolitAir,B737,M,0,6:30 AM,pair_arr,
+J9534,Departure,Jazeera Airways,A20N,M,186,6:30 AM,dep_only,60.0
+BS343,Departure,US-Bangla Airlines,B738,M,189,6:35 AM,dep_only,4.0
+FZ501,Arrival,flydubai,B38M,M,189,6:55 AM,pair_arr,42.0
+G9518,Arrival,Air Arabia,A320,M,180,7:10 AM,pair_arr,33.0
+2A441,Departure,Air Astra,AT76,S,72,7:10 AM,dep_only,9.0
+BS101,Departure,US-Bangla Airlines,AT76,S,72,7:10 AM,dep_only,11.0
+BS141,Departure,US-Bangla Airlines,AT76,S,72,7:10 AM,dep_only,7.0
+BS531,Departure,US-Bangla Airlines,AT76,S,72,7:15 AM,dep_only,9.0
+VQ921,Departure,NOVOAIR,AT72,S,72,7:15 AM,dep_only,
+BS326,Arrival,US-Bangla Airlines,B738,M,189,7:20 AM,arr_only,156.0
+BS334,Arrival,US-Bangla Airlines,B738,M,189,7:25 AM,arr_only,-15.0
+2A431,Departure,Air Astra,AT76,S,72,7:25 AM,dep_only,26.0
+TK713,Departure,Turkish Airlines,A333,L,300,7:25 AM,dep_only,20.0
+2A411,Departure,Air Astra,AT76,S,72,7:35 AM,dep_only,14.0
+BS308,Arrival,BBN Airlines,A320,M,180,7:40 AM,arr_only,0.0
+BS143,Departure,US-Bangla Airlines,AT76,S,72,7:50 AM,dep_only,11.0
+BS346,Arrival,US-Bangla Airlines,B738,M,189,8:00 AM,pair_arr,
+2A443,Departure,Air Astra,AT76,S,72,8:00 AM,dep_only,17.0
+BG121,Departure,Biman Bangladesh Airlines,B773,L,419,8:00 AM,dep_only,45.0
+BG349,Departure,Biman Bangladesh Airlines,B77W,L,419,8:00 AM,dep_only,14.0
+BG401,Departure,Biman Bangladesh Airlines,DH8D,S,74,8:00 AM,dep_only,21.0
+BG433,Departure,Biman Bangladesh Airlines,DH8,S,74,8:00 AM,dep_only,23.0
+G9519,Departure,Air Arabia,A320,M,180,8:00 AM,pair_dep,53.0
+SH502,Departure,Fly Jinnah / Unbranded (SH502),B737,M,0,8:00 AM,pair_dep,
+FZ502,Departure,flydubai,B38M,M,189,8:05 AM,pair_dep,52.0
+G9512,Arrival,Air Arabia,A321,M,220,8:15 AM,pair_arr,14.0
+BG391,Departure,Biman Bangladesh Airlines,DH8,S,74,8:15 AM,dep_only,27.0
+EK582,Arrival,Emirates,B77W,L,396,8:20 AM,pair_arr,21.0
+BS315,Departure,US-Bangla Airlines,A333,L,300,8:20 AM,dep_only,195.0
+BG584,Departure,Biman Bangladesh Airlines,B738,M,189,8:25 AM,dep_only,23.0
+BG338,Arrival,Biman Bangladesh Airlines,B788,L,271,8:30 AM,arr_only,3.0
+BS362,Arrival,US-Bangla Airlines,A333,L,300,8:35 AM,arr_only,51.0
+8K713,Arrival,K-Mile Air,B738,M,0,8:45 AM,pair_arr,28.0
+VQ901,Departure,NOVOAIR,AT72,S,72,8:45 AM,dep_only,14.0
+BG348,Arrival,Biman Bangladesh Airlines,B788,L,271,8:50 AM,arr_only,59.0
+BS322,Arrival,US-Bangla Airlines,B738,M,189,8:50 AM,arr_only,-14.0
+GF250,Arrival,Gulf Air,A21N,M,220,8:50 AM,pair_arr,-11.0
+BS145,Departure,US-Bangla Airlines,AT72,S,72,8:50 AM,dep_only,4.0
+G9513,Departure,Air Arabia,A321,M,220,9:05 AM,pair_dep,53.0
+QR640,Arrival,Qatar Airways,B77W,L,396,9:15 AM,arr_only,-13.0
+BS345,Departure,US-Bangla Airlines,B738,M,189,9:15 AM,pair_dep,
+VQ963,Departure,NOVOAIR,AT72,S,72,9:15 AM,dep_only,
+BS532,Arrival,US-Bangla Airlines,AT72,S,72,9:25 AM,arr_only,-8.0
+BG328,Arrival,Biman Bangladesh Airlines,B738,M,189,9:30 AM,arr_only,43.0
+BS102,Arrival,US-Bangla Airlines,AT72,S,72,9:30 AM,arr_only,-7.0
+BS337,Departure,US-Bangla Airlines,B738,M,189,9:30 AM,dep_only,22.0
+2A432,Arrival,Air Astra,AT72,S,72,9:35 AM,arr_only,-3.0
+BS217,Departure,US-Bangla Airlines,B738,M,189,9:35 AM,dep_only,144.0
+8K714,Departure,K-Mile Asia,B738,M,0,9:45 AM,pair_dep,47.0
+BS142,Arrival,US-Bangla Airlines,AT72,S,72,9:50 AM,arr_only,-12.0
+GF251,Departure,Gulf Air,A21N,M,220,9:50 AM,pair_dep,25.0
+2A412,Arrival,Air Astra,AT72,S,72,9:55 AM,arr_only,-10.0
+2A442,Arrival,Air Astra,AT72,S,72,9:55 AM,arr_only,-20.0
+VQ922,Arrival,Novoair,AT72,S,72,9:55 AM,arr_only,
+EK583,Departure,Emirates,B77W,L,396,9:55 AM,pair_dep,42.0
+Q2502,Arrival,Maldivian,A332,L,250,10:00 AM,arr_only,27.0

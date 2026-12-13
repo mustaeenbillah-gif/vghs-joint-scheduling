@@ -1,0 +1,41 @@
+stand,lat,lon,x_m,y_m,along_m,offset_m,row,nn_spacing_m,max_span_est_m,size_class_est,contact_bridge,dist_to_contact_centroid_m,size_class,size_source,type
+B12,23.844056,90.406472,883.70254,78.763073,2059.568137,-760.963113,A/B (south),50.2,42.7,M,False,468.0,M,stand spacing (estimate),remote
+B13,23.843722,90.406806,917.604172,41.698097,2109.47968,-766.617392,A/B (south),48.4,40.9,M,False,517.0,M,stand spacing (estimate),remote
+B14,23.843389,90.407111,948.680668,4.633122,2157.73127,-769.985639,A/B (south),48.4,40.9,M,False,565.0,M,stand spacing (estimate),remote
+B17,23.841917,90.40825,1064.511244,-159.07052,2358.254477,-767.52631,A/B (south),181.4,173.9,L,False,765.0,L,"isolated stand, spacing not limiting",remote
+A15,23.840583,90.409278,1169.041276,-307.330422,2539.641161,-764.997065,A/B (south),181.4,173.9,L,False,946.0,L,"isolated stand, spacing not limiting",remote
+C14,23.851889,90.400944,321.500476,949.789998,1024.423018,-817.828287,C inner (terminal),49.1,41.6,M,False,570.0,M,stand spacing (estimate),remote
+C13,23.851528,90.401222,349.751836,909.636275,1073.513996,-817.095658,C inner (terminal),34.1,26.6,S,False,521.0,S,stand spacing (estimate),remote
+C12N,23.851278,90.401417,369.527788,881.837543,1107.627746,-816.764301,C inner (terminal),34.1,26.6,S,False,487.0,S,stand spacing (estimate),remote
+C12,23.851,90.401639,392.128876,850.950064,1145.900792,-816.904135,C inner (terminal),38.3,30.8,S,False,449.0,S,stand spacing (estimate),remote
+C11,23.850722,90.401861,414.729964,820.062584,1184.173838,-817.043968,C inner (terminal),38.3,30.8,S,False,411.0,S,AIP AD 2.9: bridge stands take A320 to B747,contact
+C10,23.850361,90.402139,442.981324,779.90886,1233.264815,-816.311338,C inner (terminal),44.2,36.7,M,False,362.0,M,AIP AD 2.9: bridge stands take A320 to B747,contact
+C9,23.850056,90.402417,471.232684,745.932633,1277.35711,-819.208395,C inner (terminal),44.2,36.7,M,False,318.0,M,AIP AD 2.9: bridge stands take A320 to B747,contact
+C8,23.849583,90.40275,505.134316,693.423918,1339.765362,-815.788459,C inner (terminal),62.5,55.0,M,True,255.0,L,"boarding bridge (A320-B747), AD 2-16 chart",contact
+C7,23.849056,90.403194,550.336492,634.737706,1413.812111,-817.882969,C inner (terminal),72.4,64.9,L,True,181.0,L,"boarding bridge (A320-B747), AD 2-16 chart",contact
+C6,23.848528,90.403611,592.713532,576.051495,1486.198907,-817.691446,C inner (terminal),70.2,62.7,M,True,109.0,L,"boarding bridge (A320-B747), AD 2-16 chart",contact
+C5,23.847997,90.403986,630.852868,517.056409,1556.345707,-813.889389,C inner (terminal),70.2,62.7,M,True,39.0,L,"boarding bridge (A320-B747), AD 2-16 chart",contact
+C4,23.847472,90.404472,680.292748,458.679072,1632.632453,-819.594433,C inner (terminal),73.4,65.9,L,True,38.0,L,"boarding bridge (A320-B747), AD 2-16 chart",contact
+C3,23.846917,90.404861,719.844652,396.904113,1705.858637,-815.302034,C inner (terminal),68.2,60.7,M,True,111.0,L,"boarding bridge (A320-B747), AD 2-16 chart",remote
+C2,23.846417,90.40525,759.396556,341.30665,1774.086137,-814.639321,C inner (terminal),68.2,60.7,M,True,179.0,L,"boarding bridge (A320-B747), AD 2-16 chart",remote
+C1,23.845861,90.405694,804.598732,279.531691,1850.632229,-814.918988,C inner (terminal),76.5,69.0,L,True,256.0,L,"boarding bridge (A320-B747), AD 2-16 chart",remote
+C15,23.850694,90.399583,183.068813,816.973836,1050.556977,-627.774414,C outer (remote),69.9,62.4,M,False,576.0,M,stand spacing (estimate),remote
+C16,23.850194,90.4,225.445853,761.376373,1120.444431,-629.397734,C outer (remote),69.9,62.4,M,False,510.0,M,stand spacing (estimate),remote
+C17,23.849611,90.400417,267.822893,696.512666,1197.82991,-625.576525,C outer (remote),65.7,58.2,M,False,440.0,M,stand spacing (estimate),remote
+C18,23.849139,90.400806,307.374797,644.00395,1263.558069,-626.728655,C outer (remote),55.8,48.3,M,False,382.0,M,stand spacing (estimate),remote
+C19,23.848722,90.401111,338.451292,597.672731,1319.307684,-624.652372,C outer (remote),53.3,45.8,M,False,336.0,M,stand spacing (estimate),remote
+C20,23.848333,90.401417,369.527788,554.430259,1372.557957,-624.390933,C outer (remote),50.2,42.7,M,False,294.0,M,stand spacing (estimate),remote
+C21,23.848,90.40175,403.42942,517.365284,1422.469501,-630.045212,C outer (remote),50.2,42.7,M,False,254.0,M,stand spacing (estimate),remote
+C22,23.847611,90.402,428.855644,474.122812,1472.399867,-625.211706,C outer (remote),50.2,42.7,M,False,227.0,M,stand spacing (estimate),remote
+C23,23.847222,90.402333,462.757276,430.880341,1527.310094,-627.2363,C outer (remote),54.9,47.4,M,False,201.0,M,stand spacing (estimate),remote
+C24,23.846083,90.403167,547.511356,304.241674,1679.58171,-621.408725,C outer (remote),48.4,40.9,M,False,212.0,M,stand spacing (estimate),remote
+C25,23.84575,90.403472,578.587852,267.176699,1727.8333,-624.776971,C outer (remote),48.4,40.9,M,False,233.0,M,stand spacing (estimate),remote
+C26,23.845361,90.40375,606.839212,223.934227,1779.42362,-622.229498,C outer (remote),51.7,44.2,M,False,268.0,M,stand spacing (estimate),remote
+C27,23.844972,90.404083,640.740844,180.691756,1834.333847,-624.254092,C outer (remote),54.9,47.4,M,False,307.0,M,stand spacing (estimate),remote
+D12,23.855944,90.395472,-235.051315,1400.747201,332.508266,-632.446866,D (north/cargo),72.4,64.9,L,False,1276.0,L,stand spacing (estimate),remote
+D13,23.855417,90.395889,-192.674275,1342.06099,404.895062,-632.255343,D (north/cargo),72.4,64.9,L,False,1204.0,L,stand spacing (estimate),remote
+D14,23.854333,90.396611,-119.220739,1221.599819,545.528181,-620.913322,D (north/cargo),30.0,22.5,S,False,1067.0,S,stand spacing (estimate),remote
+D15,23.854111,90.396778,-102.269923,1196.889835,575.482636,-620.110776,D (north/cargo),30.0,22.5,S,False,1038.0,S,stand spacing (estimate),remote
+D16,23.853833,90.396972,-82.493971,1166.002356,612.095728,-617.964576,D (north/cargo),25.1,17.6,S,False,1003.0,S,stand spacing (estimate),remote
+D17,23.853667,90.397139,-65.543155,1147.469868,637.0515,-620.791716,D (north/cargo),25.1,17.6,S,False,978.0,S,stand spacing (estimate),remote
+D18,23.853417,90.397333,-45.767203,1119.671136,671.16525,-620.46036,D (north/cargo),34.1,26.6,S,False,944.0,S,stand spacing (estimate),remote

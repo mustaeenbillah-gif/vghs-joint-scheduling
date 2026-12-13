@@ -1,0 +1,118 @@
+node,along_m,offset_m,kind,source,px,py
+RWY14,0.0,0.0,runway,"AD 2-16 chart, digitised",313.0,690.0
+RWY_N2,12.1,0.0,runway,"AD 2-16 chart, digitised",318.0,690.0
+RWY_N1,815.3,0.0,runway,"AD 2-16 chart, digitised",720.0,690.0
+RWY_CW,1342.6,0.0,runway,"AD 2-16 chart, digitised",940.0,690.0
+RWY_CE,1810.9,0.0,runway,"AD 2-16 chart, digitised",1105.0,690.0
+RWY_S1,1976.6,0.0,runway,"AD 2-16 chart, digitised",1160.0,690.0
+RWY_S2,2364.0,0.0,runway,"AD 2-16 chart, digitised",1295.0,690.0
+RWY_S3,3187.1,0.0,runway,"AD 2-16 chart, digitised",1552.0,690.0
+RWY32,3207.0,0.0,runway,"AD 2-16 chart, digitised",1558.0,690.0
+HP_N2,12.1,-222.3,holding,"AD 2-16 chart, digitised",318.0,612.0
+HP_N1,514.9,-208.0,holding,"AD 2-16 chart, digitised",555.0,617.0
+HP_C,1609.4,-222.3,holding,"AD 2-16 chart, digitised",1034.0,612.0
+HP_S1,2231.5,-233.7,holding,"AD 2-16 chart, digitised",1248.0,608.0
+HP_S2,2642.5,-213.8,holding,"AD 2-16 chart, digitised",1388.0,615.0
+HP_S3,3187.1,-313.5,holding,"AD 2-16 chart, digitised",1552.0,580.0
+C_Y,1609.4,-142.5,taxiway,"AD 2-16 chart, digitised",1034.0,640.0
+PAR_N2,12.1,-550.1,taxiway,"AD 2-16 chart, digitised",318.0,497.0
+PAR_N1,483.5,-550.1,taxiway,"AD 2-16 chart, digitised",537.0,497.0
+PAR_T9,982.6,-550.1,taxiway,"AD 2-16 chart, digitised",810.0,497.0
+PAR_C,1609.4,-550.1,taxiway,"AD 2-16 chart, digitised",1034.0,497.0
+PAR_T6,1939.7,-541.5,taxiway,"AD 2-16 chart, digitised",1148.0,500.0
+PAR_T5,2270.9,-541.5,taxiway,"AD 2-16 chart, digitised",1262.0,500.0
+PAR_T4,2449.0,-541.5,taxiway,"AD 2-16 chart, digitised",1325.0,500.0
+PAR_T3,2682.4,-541.5,taxiway,"AD 2-16 chart, digitised",1400.0,500.0
+PAR_T2,2948.0,-541.5,taxiway,"AD 2-16 chart, digitised",1480.0,500.0
+PAR_S3,3187.1,-541.5,taxiway,"AD 2-16 chart, digitised",1552.0,500.0
+CARGO_T10,483.5,-769.5,apron,"AD 2-16 chart, digitised",537.0,420.0
+DLANE_W,483.5,-692.6,apron,"AD 2-16 chart, digitised",537.0,447.0
+CLANE_W,982.6,-712.5,apron,"AD 2-16 chart, digitised",810.0,440.0
+CLANE_C,1609.4,-712.5,apron,"AD 2-16 chart, digitised",1034.0,440.0
+CLANE_E,1899.8,-712.5,apron,"AD 2-16 chart, digitised",1135.0,440.0
+T3L_T6,1939.7,-655.5,apron,"AD 2-16 chart, digitised",1148.0,460.0
+T3L_T5,2270.9,-655.5,apron,"AD 2-16 chart, digitised",1262.0,460.0
+T3L_T4,2449.0,-655.5,apron,"AD 2-16 chart, digitised",1325.0,460.0
+T3L_T3,2682.4,-655.5,apron,"AD 2-16 chart, digitised",1400.0,460.0
+T3L_T2,2948.0,-655.5,apron,"AD 2-16 chart, digitised",1480.0,460.0
+T3L_T1,3187.1,-655.5,apron,"AD 2-16 chart, digitised",1552.0,460.0
+B12,2059.6,-761.0,stand,AIP stand coordinates,,
+B13,2109.5,-766.6,stand,AIP stand coordinates,,
+B14,2157.7,-770.0,stand,AIP stand coordinates,,
+B17,2358.3,-767.5,stand,AIP stand coordinates,,
+A15,2539.6,-765.0,stand,AIP stand coordinates,,
+C14,1024.4,-817.8,stand,AIP stand coordinates,,
+C13,1073.5,-817.1,stand,AIP stand coordinates,,
+C12N,1107.6,-816.8,stand,AIP stand coordinates,,
+C12,1145.9,-816.9,stand,AIP stand coordinates,,
+C11,1184.2,-817.0,stand,AIP stand coordinates,,
+C10,1233.3,-816.3,stand,AIP stand coordinates,,
+C9,1277.4,-819.2,stand,AIP stand coordinates,,
+C8,1339.8,-815.8,stand,AIP stand coordinates,,
+C7,1413.8,-817.9,stand,AIP stand coordinates,,
+C6,1486.2,-817.7,stand,AIP stand coordinates,,
+C5,1556.3,-813.9,stand,AIP stand coordinates,,
+C4,1632.6,-819.6,stand,AIP stand coordinates,,
+C3,1705.9,-815.3,stand,AIP stand coordinates,,
+C2,1774.1,-814.6,stand,AIP stand coordinates,,
+C1,1850.6,-814.9,stand,AIP stand coordinates,,
+C15,1050.6,-627.8,stand,AIP stand coordinates,,
+C16,1120.4,-629.4,stand,AIP stand coordinates,,
+C17,1197.8,-625.6,stand,AIP stand coordinates,,
+C18,1263.6,-626.7,stand,AIP stand coordinates,,
+C19,1319.3,-624.7,stand,AIP stand coordinates,,
+C20,1372.6,-624.4,stand,AIP stand coordinates,,
+C21,1422.5,-630.0,stand,AIP stand coordinates,,
+C22,1472.4,-625.2,stand,AIP stand coordinates,,
+C23,1527.3,-627.2,stand,AIP stand coordinates,,
+C24,1679.6,-621.4,stand,AIP stand coordinates,,
+C25,1727.8,-624.8,stand,AIP stand coordinates,,
+C26,1779.4,-622.2,stand,AIP stand coordinates,,
+C27,1834.3,-624.3,stand,AIP stand coordinates,,
+D12,332.5,-632.4,stand,AIP stand coordinates,,
+D13,404.9,-632.3,stand,AIP stand coordinates,,
+D14,545.5,-620.9,stand,AIP stand coordinates,,
+D15,575.5,-620.1,stand,AIP stand coordinates,,
+D16,612.1,-618.0,stand,AIP stand coordinates,,
+D17,637.1,-620.8,stand,AIP stand coordinates,,
+D18,671.2,-620.5,stand,AIP stand coordinates,,
+LANE_B12,2059.6,-655.5,apron,lane point at stand,,
+LANE_B13,2109.5,-655.5,apron,lane point at stand,,
+LANE_B14,2157.7,-655.5,apron,lane point at stand,,
+LANE_B17,2358.3,-655.5,apron,lane point at stand,,
+LANE_A15,2539.6,-655.5,apron,lane point at stand,,
+LANE_C14,1024.4,-712.5,apron,lane point at stand,,
+LANE_C13,1073.5,-712.5,apron,lane point at stand,,
+LANE_C12N,1107.6,-712.5,apron,lane point at stand,,
+LANE_C12,1145.9,-712.5,apron,lane point at stand,,
+LANE_C11,1184.2,-712.5,apron,lane point at stand,,
+LANE_C10,1233.3,-712.5,apron,lane point at stand,,
+LANE_C9,1277.4,-712.5,apron,lane point at stand,,
+LANE_C8,1339.8,-712.5,apron,lane point at stand,,
+LANE_C7,1413.8,-712.5,apron,lane point at stand,,
+LANE_C6,1486.2,-712.5,apron,lane point at stand,,
+LANE_C5,1556.3,-712.5,apron,lane point at stand,,
+LANE_C4,1632.6,-712.5,apron,lane point at stand,,
+LANE_C3,1705.9,-712.5,apron,lane point at stand,,
+LANE_C2,1774.1,-712.5,apron,lane point at stand,,
+LANE_C1,1850.6,-712.5,apron,lane point at stand,,
+LANE_C15,1050.6,-712.5,apron,lane point at stand,,
+LANE_C16,1120.4,-712.5,apron,lane point at stand,,
+LANE_C17,1197.8,-712.5,apron,lane point at stand,,
+LANE_C18,1263.6,-712.5,apron,lane point at stand,,
+LANE_C19,1319.3,-712.5,apron,lane point at stand,,
+LANE_C20,1372.6,-712.5,apron,lane point at stand,,
+LANE_C21,1422.5,-712.5,apron,lane point at stand,,
+LANE_C22,1472.4,-712.5,apron,lane point at stand,,
+LANE_C23,1527.3,-712.5,apron,lane point at stand,,
+LANE_C24,1679.6,-712.5,apron,lane point at stand,,
+LANE_C25,1727.8,-712.5,apron,lane point at stand,,
+LANE_C26,1779.4,-712.5,apron,lane point at stand,,
+LANE_C27,1834.3,-712.5,apron,lane point at stand,,
+LANE_D12,332.5,-769.5,apron,lane point at stand,,
+LANE_D13,404.9,-769.5,apron,lane point at stand,,
+LANE_D14,545.5,-692.6,apron,lane point at stand,,
+LANE_D15,575.5,-692.6,apron,lane point at stand,,
+LANE_D16,612.1,-692.6,apron,lane point at stand,,
+LANE_D17,637.1,-692.6,apron,lane point at stand,,
+LANE_D18,671.2,-692.6,apron,lane point at stand,,
